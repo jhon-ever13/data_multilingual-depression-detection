@@ -1,0 +1,8 @@
+﻿modelo,protocolo,ajustes,epocas,tokens,seleccion,pruebas_disponibles,modelo_origen,datos_ajuste,semilla,lr,particiones
+BERT-base,k=5,5,3,128,Última época fijada de antemano,"EN, PT, FR",google-bert/bert-base-uncased,depression_dataset_reddit_cleaned.csv,42,2e-05,csv/resultados_cv_bert/particiones.csv
+EuroBERT-210m,k=5,5,3,128,Última época fijada de antemano,"EN, ES, PT, FR",EuroBERT/EuroBERT-210m,depression_dataset_reddit_cleaned.csv,42,2e-05,csv/resultados_cv_eurobert/particiones.csv
+mmBERT-small,k=5,5,3,128,Última época fijada de antemano,"EN, ES, PT, FR",jhu-clsp/mmBERT-small,depression_dataset_reddit_cleaned.csv,42,2e-05,csv/resultados_cv_mmbert/particiones.csv
+BERTweet-base,k=5,5,3,128,Última época fijada de antemano,"EN, PT, FR",vinai/bertweet-base,depression_dataset_reddit_cleaned.csv,42,2e-05,csv/resultados_cv_bertweet_k5/particiones.csv
+BERTweet-base,k=4,4,3,128,Última época fijada de antemano,"EN, ES",vinai/bertweet-base,depression_dataset_reddit_cleaned.csv,42,2e-05,csv/resultados_cv_bertweet_k4/particiones.csv
+mBERT,Holdout,1,2,128,Mejor macro-F1 de validación EN (época 2),"EN, ES, PT, FR",google-bert/bert-base-multilingual-cased,depression_dataset_reddit_cleaned.csv,42,2e-05,csv/resultados_mbert_distilmbert_holdout/particiones.csv
+DistilmBERT,Holdout,1,2,128,Mejor macro-F1 de validación EN (época 2),"EN, ES, PT, FR",distilbert/distilbert-base-multilingual-cased,depression_dataset_reddit_cleaned.csv,42,2e-05,csv/resultados_mbert_distilmbert_holdout/particiones.csv

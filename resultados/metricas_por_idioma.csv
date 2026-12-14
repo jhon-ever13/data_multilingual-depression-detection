@@ -1,0 +1,27 @@
+﻿modelo,protocolo,idioma,estado,ajustes_evaluados,textos_evaluados,accuracy,precision_macro,recall_macro,macro_f1,dataset,origen
+BERT-base,k=5,EN,Evaluado,5,7650,0.9809150326797385,0.981029163286492,0.9808575729991732,0.9809069444756602,depression_dataset_reddit_cleaned.csv,Reddit
+BERT-base,k=5,ES,Sin prueba guardada,0,,,,,,etiquetas_twitter_es_actualizado.csv,Twitter · etiquetas actualizadas
+BERT-base,k=5,PT,Evaluado,5,6438,0.49170549860205026,0.5599459953941905,0.5097638330604324,0.3877620969239527,depression_portuguese.csv,Sintético
+BERT-base,k=5,FR,Evaluado,5,6258,0.4689677213167146,0.5150890494419356,0.5011023718648884,0.3281884493800066,depression_french.csv,Sintético
+EuroBERT-210m,k=5,EN,Evaluado,5,7650,0.9674509803921568,0.9684033883319983,0.967553029656564,0.9674263460763367,depression_dataset_reddit_cleaned.csv,Reddit
+EuroBERT-210m,k=5,ES,Evaluado,5,1000,0.6260000000000001,0.5320296994512166,0.5341373990079135,0.5208012647935215,etiquetas_twitter_es_actualizado.csv,Twitter · etiquetas actualizadas
+EuroBERT-210m,k=5,PT,Evaluado,5,6438,0.4713264989127057,0.4727793659677464,0.4737632831334853,0.4656199574846081,depression_portuguese.csv,Sintético
+EuroBERT-210m,k=5,FR,Evaluado,5,6258,0.48526685842122086,0.5017356123141691,0.49794459028850857,0.46530914346268853,depression_french.csv,Sintético
+mmBERT-small,k=5,EN,Evaluado,5,7650,0.9773856209150326,0.9781235753414771,0.9771971050328032,0.9773612321540085,depression_dataset_reddit_cleaned.csv,Reddit
+mmBERT-small,k=5,ES,Evaluado,5,1000,0.54,0.5837871030979058,0.6115854029452914,0.5225508361816207,etiquetas_twitter_es_actualizado.csv,Twitter · etiquetas actualizadas
+mmBERT-small,k=5,PT,Evaluado,5,6438,0.4788754271512892,0.4942341992386979,0.49373819996766954,0.4109804498955267,depression_portuguese.csv,Sintético
+mmBERT-small,k=5,FR,Evaluado,5,6258,0.46631511665068714,0.46851178382267306,0.49722498044850666,0.33767644193864854,depression_french.csv,Sintético
+BERTweet-base,k=5,EN,Evaluado,5,7650,0.984967320261438,0.9850440959229493,0.9849189982043869,0.9849615395056734,depression_dataset_reddit_cleaned.csv,Reddit
+BERTweet-base,k=5,ES,Sin prueba guardada,0,,,,,,etiquetas_twitter_es_actualizado.csv,Twitter · etiquetas actualizadas
+BERTweet-base,k=5,PT,Evaluado,5,6438,0.477260018639329,0.40243254197271894,0.49787367381365444,0.3337163202481032,depression_portuguese.csv,Sintético
+BERTweet-base,k=5,FR,Evaluado,5,6258,0.4677852348993289,0.7226358440496148,0.5005056922951935,0.3196371644211665,depression_french.csv,Sintético
+BERTweet-base,k=4,EN,Evaluado,4,7650,0.9852284495862925,0.9852821335302295,0.985196164662264,0.9852234247337578,depression_dataset_reddit_cleaned.csv,Reddit
+BERTweet-base,k=4,ES,Evaluado,4,1000,0.3825,0.5534116845311772,0.5466250255763669,0.36891944554186784,etiquetas_twitter_es_actualizado.csv,Twitter · etiquetas actualizadas
+mBERT,Holdout,EN,Evaluado,1,1148,0.980836236933798,0.9810361170523041,0.980708976974643,0.9808248299319728,depression_dataset_reddit_cleaned.csv,Reddit
+mBERT,Holdout,ES,Evaluado,1,1000,0.552,0.555692915811499,0.5769807168018758,0.5205807821382097,etiquetas_twitter_es_actualizado.csv,Twitter · etiquetas actualizadas
+mBERT,Holdout,PT,Evaluado,1,6438,0.4894377135756446,0.5035032465887949,0.5022401208447064,0.44619453392534797,depression_portuguese.csv,Sintético
+mBERT,Holdout,FR,Evaluado,1,6258,0.47315436241610737,0.5134837999529548,0.5026048825802555,0.36252386176098056,depression_french.csv,Sintético
+DistilmBERT,Holdout,EN,Evaluado,1,1148,0.9773519163763066,0.9783530013517957,0.9770110754881959,0.9773215615360068,depression_dataset_reddit_cleaned.csv,Reddit
+DistilmBERT,Holdout,ES,Evaluado,1,1000,0.687,0.5374829682423226,0.531642804607617,0.5323996265172736,etiquetas_twitter_es_actualizado.csv,Twitter · etiquetas actualizadas
+DistilmBERT,Holdout,PT,Evaluado,1,6438,0.4731283007145076,0.47632990295416466,0.4771525076591443,0.47020778585596673,depression_portuguese.csv,Sintético
+DistilmBERT,Holdout,FR,Evaluado,1,6258,0.47746883988494726,0.5089493299431388,0.5033736070843287,0.3984592021926738,depression_french.csv,Sintético
